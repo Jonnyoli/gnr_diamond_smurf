@@ -1,0 +1,6 @@
+flask
+flask_sqlalchemy
+discord.py
+python-dotenv
+requests
+fastapi

@@ -1,0 +1,204 @@
+[
+    {
+        "numero": 1,
+        "autor_id": "713719718091030599",
+        "inicio": "2025-08-10T19:10:40.609424",
+        "finalizado": true,
+        "participantes": [
+            {
+                "id": 713719718091030599,
+                "nome": "T-03 | Smurf Oliveira",
+                "entrada": "2025-08-10T19:10:40.609424",
+                "saida": "2025-08-10T19:11:11.015328"
+            },
+            {
+                "id": 816349100613304342,
+                "nome": "D-03 | José António",
+                "entrada": "2025-08-10T19:10:57.363210",
+                "saida": "2025-08-10T19:11:08.099780"
+            }
+        ],
+        "comandantes": [],
+        "hora_finalizacao": "2025-08-10T19:11:11.015328"
+    },
+    {
+        "numero": 1,
+        "autor_id": "713719718091030599",
+        "inicio": "2025-08-10T19:11:25.513601",
+        "finalizado": true,
+        "participantes": [
+            {
+                "id": 713719718091030599,
+                "nome": "T-03 | Smurf Oliveira",
+                "entrada": "2025-08-10T19:11:25.513601",
+                "saida": "2025-08-10T19:12:12.487080"
+            },
+            {
+                "id": 816349100613304342,
+                "nome": "D-03 | José António",
+                "entrada": "2025-08-10T19:11:34.910498",
+                "saida": "2025-08-10T19:12:12.487080"
+            }
+        ],
+        "comandantes": [],
+        "hora_finalizacao": "2025-08-10T19:12:12.487080"
+    },
+    {
+        "numero": 1,
+        "autor_id": "713719718091030599",
+        "inicio": "2025-08-10T19:17:13.726000",
+        "finalizado": true,
+        "participantes": [
+            {
+                "id": 713719718091030599,
+                "nome": "T-03 | Smurf Oliveira",
+                "entrada": "2025-08-10T19:17:13.726000",
+                "saida": "2025-08-10T19:17:16.773459"
+            }
+        ],
+        "comandantes": [],
+        "hora_finalizacao": "2025-08-10T19:17:16.773459"
+    },
+    {
+        "timestamp": "2025-08-10 20:17:28",
+        "user_id": "713719718091030599",
+        "nome": "jonny_oliveira19",
+        "acao": "Fechou Serviço",
+        "detalhes": "Duração: 0:39:50"
+    },
+    {
+        "timestamp": "2025-08-10 20:17:53",
+        "user_id": "816349100613304342",
+        "nome": "tohh",
+        "acao": "Fechou Serviço",
+        "detalhes": "Duração: 0:32:52"
+    },
+    {
+        "timestamp": "2025-08-10 20:33:04",
+        "user_id": "713719718091030599",
+        "nome": "jonny_oliveira19",
+        "acao": "Entrou em Serviço",
+        "detalhes": ""
+    },
+    {
+        "timestamp": "2025-08-10 20:33:06",
+        "user_id": "713719718091030599",
+        "nome": "jonny_oliveira19",
+        "acao": "Iniciou Pausa",
+        "detalhes": ""
+    },
+    {
+        "timestamp": "2025-08-10 20:33:07",
+        "user_id": "713719718091030599",
+        "nome": "jonny_oliveira19",
+        "acao": "Terminou Pausa",
+        "detalhes": "Duração: 0:00:01"
+    },
+    {
+        "timestamp": "2025-08-10 20:33:08",
+        "user_id": "713719718091030599",
+        "nome": "jonny_oliveira19",
+        "acao": "Fechou Serviço",
+        "detalhes": "Duração: 0:00:04"
+    },
+    {
+        "numero": 1,
+        "autor_id": "713719718091030599",
+        "inicio": "2025-08-10T19:35:10.094856",
+        "finalizado": true,
+        "participantes": [
+            {
+                "id": 713719718091030599,
+                "nome": "T-03 | Smurf Oliveira",
+                "entrada": "2025-08-10T19:35:10.094856",
+                "saida": "2025-08-10T19:35:19.955723"
+            }
+        ],
+        "comandantes": [],
+        "hora_finalizacao": "2025-08-10T19:35:19.955723"
+    },
+    {
+        "timestamp": "2025-08-10 20:42:10",
+        "user_id": "713719718091030599",
+        "nome": "jonny_oliveira19",
+        "acao": "Entrou em Serviço",
+        "detalhes": ""
+    },
+    {
+        "timestamp": "2025-08-10 20:45:27",
+        "user_id": "713719718091030599",
+        "nome": "jonny_oliveira19",
+        "acao": "Fechou Serviço",
+        "detalhes": "Duração: 0:03:17"
+    },
+    {
+        "timestamp": "2025-08-10 20:45:39",
+        "user_id": "713719718091030599",
+        "nome": "jonny_oliveira19",
+        "acao": "Entrou em Serviço",
+        "detalhes": ""
+    },
+    {
+        "numero": 1,
+        "autor_id": "713719718091030599",
+        "inicio": "2025-08-10T19:47:38.972634",
+        "finalizado": true,
+        "participantes": [
+            {
+                "id": 713719718091030599,
+                "nome": "T-03 | Smurf Oliveira",
+                "entrada": "2025-08-10T19:47:38.972634",
+                "saida": "2025-08-10T19:48:05.160192"
+            },
+            {
+                "id": 688328628555088126,
+                "nome": "D-08 | Jusefino Gomes",
+                "entrada": "2025-08-10T19:47:45.863122",
+                "saida": "2025-08-10T19:48:05.160192"
+            },
+            {
+                "id": 816349100613304342,
+                "nome": "D-03 | José António",
+                "entrada": "2025-08-10T19:47:53.399435",
+                "saida": "2025-08-10T19:47:58.794350"
+            }
+        ],
+        "comandantes": [],
+        "hora_finalizacao": "2025-08-10T19:48:05.160192"
+    },
+    {
+        "timestamp": "2025-08-11 00:22:19",
+        "user_id": "713719718091030599",
+        "nome": "jonny_oliveira19",
+        "acao": "Fechou Serviço",
+        "detalhes": "Duração: 3:36:40"
+    },
+    {
+        "timestamp": "2025-08-11 00:22:25",
+        "user_id": "713719718091030599",
+        "nome": "jonny_oliveira19",
+        "acao": "Entrou em Serviço",
+        "detalhes": ""
+    },
+    {
+        "timestamp": "2025-08-11 00:22:27",
+        "user_id": "713719718091030599",
+        "nome": "jonny_oliveira19",
+        "acao": "Fechou Serviço",
+        "detalhes": "Duração: 0:00:02"
+    },
+    {
+        "timestamp": "2025-08-11 00:53:08",
+        "user_id": "713719718091030599",
+        "nome": "jonny_oliveira19",
+        "acao": "Entrou em Serviço",
+        "detalhes": ""
+    },
+    {
+        "timestamp": "2025-08-11 00:53:09",
+        "user_id": "713719718091030599",
+        "nome": "jonny_oliveira19",
+        "acao": "Fechou Serviço",
+        "detalhes": "Duração: 0:00:01"
+    }
+]
